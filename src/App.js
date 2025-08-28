@@ -52,6 +52,7 @@ function App() {
     loadBlockchainData()
   }, [])
 
+  
   return (
     <div>
       <header>

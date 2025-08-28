@@ -35,6 +35,7 @@
       "last 1 safari version"
     ]
   },
+  
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^2.0.1",
     "@openzeppelin/contracts": "^4.8.2",
