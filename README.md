@@ -5,6 +5,12 @@ Users can **browse events, view details, and purchase tickets** directly through
 
 ---
 
+## 🔎 Preview  
+
+![App Screenshot](src/assets/Screenshot.png)  
+
+---
+
 ## ⚡ Technology Stack & Tools  
 
 - **Solidity** → Writing Smart Contracts & Tests  
@@ -30,8 +36,8 @@ Before running the project, ensure you have the following installed:
 
 ### 1. Clone/Download the Repository  
 ```bash
-git clone https://github.com/<your-username>/TokenMaster.git
-cd TokenMaster
+git clone https://github.com/FtBunny/tokenmaster.git
+cd tokenmaster
 ```
 
 2. **Install Dependencies**
